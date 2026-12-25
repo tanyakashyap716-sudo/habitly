@@ -11,7 +11,7 @@
 <body>
     <header>
         <h1>Habitly 🌱</h1>
-        <p>Wednesday, 16 December 2026</p>
+        <p id="today-date"></p>
     </header>
 
     <main>
@@ -19,61 +19,62 @@
             <h2>Your Progress</h2>
 
             <div>
-                <h3>3/5</h3>
+                <h3 id="done-today">0/5</h3>
                 <p>Done Today</p>
             </div>
 
             <div>
-                <h3>12 days</h3>
+                <h3>—</h3>
                 <p>Best Streak</p>
             </div>
 
             <div>
-                <h3>78%</h3>
+                <h3>—</h3>
                 <p>This Week</p>
             </div>
 
         </section>
 
+
+        <section class="quote-card">
+            <h2>Daily Motivation 🌟</h2>
+
+            <p id="quote-text">Loading...</p>
+
+            <p id="quote-author"></p>
+        </section>
+
+
         <section>
             <h2>Your Habits</h2>
 
-            <article>
-                <h3>💧 Drink Water</h3>
-                <p>🔥 12 day streak</p>
-                <button>Complete</button>
-            </article>
+            <div class="add-habit">
+                <input type="text" id="habit-input" placeholder="Enter a new habit...">
 
-            <article>
-                <h3>📚 Read 20 Pages</h3>
-                <p>🔥 7 day streak</p>
-                <button>Complete</button>
-            </article>
+                <div class="emoji-picker">
+                    <button type="button" class="emoji-btn">📚</button>
+                    <button type="button" class="emoji-btn">💧</button>
+                    <button type="button" class="emoji-btn">🏃</button>
+                    <button type="button" class="emoji-btn">🧘</button>
+                    <button type="button" class="emoji-btn">💻</button>
+                    <button type="button" class="emoji-btn">🎯</button>
+                </div>
 
-            <article>
-                <h3>🏃 Morning Run</h3>
-                <p>🔥 4 day streak</p>
-                <button>Complete</button>
-            </article>
+                <button type="button" id="add-btn">Add Habit</button>
 
-            <article>
-                <h3>🧘 Meditation</h3>
-                <p>🔥 5 day streak</p>
-                <button>Complete</button>
-            </article>
+                <p id="message"></p>
+            </div>
 
-            <article>
-                <h3>💻 Coding Practice</h3>
-                <p>🔥 3 day streak</p>
-                <button>Complete</button>
-            </article>
-
+            <div id="habits-container"></div>
         </section>
+
     </main>
-    
+
     <footer>
         <p>Built with the CodGen Frontend Internship | codgen.in</p>
     </footer>
+
+    <script src="script.js"></script>
 </body>
 
 </html>
